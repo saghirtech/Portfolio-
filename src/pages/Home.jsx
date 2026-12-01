@@ -117,7 +117,7 @@ const Home = () => {
                     transition={{ delay: 1, duration: 1.2 }}
                 >
                     {/* Optional hero image here */}
-                    <img className="justify-center items-center mt-14 border border-amber-900  w-70 h-70 overflow-hidden rounded-full bg-black" src={saghir} alt="saghir pic" />
+                    <img className="  w-70 h-70 overflow-hidden rounded-full" src={saghir} alt="saghir pic" />
                 </motion.div>
             </div>
         </section>
