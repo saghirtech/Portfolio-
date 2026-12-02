@@ -2,7 +2,7 @@ import React, { useState, useEffect, useMemo } from "react";
 import ParticaleBackground from "../component/ParticaleBackground";
 import { motion } from "framer-motion";
 
-import saghir from "../assets/saghir.jpg"
+// import saghir from "../assets/saghir.jpg"
 
 const Home = () => {
     const roles = useMemo(() => ["Full Stack Developer", "MERN Stack Developer"], []);
@@ -117,7 +117,7 @@ const Home = () => {
                     transition={{ delay: 1, duration: 1.2 }}
                 >
                     {/* Optional hero image here */}
-                    <img className="  w-70 h-70 overflow-hidden rounded-full" src={saghir} alt="saghir pic" />
+                    {/* <img className="  w-70 h-70 overflow-hidden rounded-full" src={saghir} alt="saghir pic" /> */}
                 </motion.div>
             </div>
         </section>
