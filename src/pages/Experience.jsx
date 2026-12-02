@@ -129,7 +129,7 @@ const Experience = () => {
                 style={{ height: `${sceneHeightVh}vh`, minHeight: "120vh" }}
             >
                 <div className="sticky top-0 flex h-screen flex-col justify-between py-10">
-                    <h2 className="text-3xl md: hidden text-center  font-semibold sm: 1xl">
+                    <h2 className="text-3xl  text-center  font-semibold sm: 1xl">
                         Experience
                     </h2>
 
