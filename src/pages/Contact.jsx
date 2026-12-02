@@ -20,7 +20,7 @@ const Contact = () => {
         setStatus("sending");
 
         try {
-            const res = await fetch("worthy-learning-production-2b50acce.up.railway.app", {
+            const res = await fetch(https://worthy-learning-production-2b50acce.up.railway.app/api/contact"", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify(formData),
