@@ -76,17 +76,20 @@ const Home = () => {
                                 Saghir
                             </span>
                         </motion.h1>
-
-                        <motion.p
+<motion.div
+    
                             initial={{ opacity: 0, y: 20 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.8, delay: 0.4 }}
                             className="mt-6 max-w-2xl text-sm text-gray-300 sm:text-base md:text-xl lg:mx-0"
-                        >
+    
+    >
+                        
+                        <p>
                             Building Modern Web Apps & Reliable Deployments.
                             Focused on clean code, performance, and practical digital solutions.
-                        </motion.p>
-
+                       </p>
+</motion.div>
                         <motion.div
                             initial={{ opacity: 0 }}
                             animate={{ opacity: 1 }}
